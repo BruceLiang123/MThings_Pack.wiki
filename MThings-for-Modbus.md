@@ -31,7 +31,7 @@ When inputting data configuration, MThings provides parameters including four it
 
 MThings supports conversion of multiple transmission and UI types, with the corresponding relationship as follows:
 
-![image](https://github.com/BruceLiang123/MThings_Pack/assets/49439470/95089fae-a89d-47e0-bcaf-19174d0aa346)
+![image](https://github.com/BruceLiang123/MThings_Pack/assets/49439470/1a1dd320-39d9-40a7-a954-ab9cc3411f15)
 
 
 ## Word order/Byte order
@@ -55,10 +55,12 @@ c)	When the quantity of registers is 2 or 4, it supports word order configurable
 d)	The other quantity of registers, word order and byte order are Big Endian by default. 
 
 # Usage Flow
-![image](https://github.com/BruceLiang123/MThings_Pack/assets/49439470/3e13f873-1b00-496e-8f0a-acd3d91b6d97)
+
+![image](https://github.com/BruceLiang123/MThings_Pack/assets/49439470/f2d30bd1-d19d-440a-a79f-5a432884d963)
 
 
 # UI Partition
+
 ![image](https://github.com/BruceLiang123/MThings_Pack/assets/49439470/b6596457-b466-44a0-bdd8-ba8961c2e1e4)
 
 1.	Main Menu: used to switch to Function Page. 
