@@ -8,8 +8,10 @@ Devices are communication nodes, and MThings include two types: master devices a
 ## Data in Modbus
 There are four types of data blocks defined in the MODBUS standard:
 ![image](https://github.com/BruceLiang123/MThings_Pack/assets/49439470/d8fc6504-d5c8-49da-87cc-30f8fb6265dd)
+
 Based on the size of data blocks, four types of data blocks can be divided into two types: BIT data and register (REG) data. Combined with read and write attributes, the relationship between data blocks is shown in the following figure: 
 ![image](https://github.com/BruceLiang123/MThings_Pack/assets/49439470/9c59d3da-e3ad-47e9-8fe6-dcaee865c4aa)
+
 Data is a specific definition within a data block, and data definitions within different data blocks are independent of each other. A data definition can contain multiple consecutive BIT/REG data addresses.
 The attributes of a piece of data include: membership data block, data name, data address, data amount, data type (protocol type), data coefficient (involved when floating point data is reshaped for transmission), byte order (involved when register data amount is 1, 2, or 4), and word order (involved when register data amount is 2, or 4). 
 
@@ -19,10 +21,13 @@ The transmission type is the type defined in the MODBUS data protocol, usually d
 MThings supports users to specify the transmission type and UI type of each data item. During debugging, the software automatically converts according to the configuration, and the data presented on the interface will be the true content of the data. 
 For example, when the slave reports voltage data of 10.5V, the data during register transfer is 0X0069. After MThings receives the data, it multiplies the integer data by a coefficient of 0.1, and the interface presents the restored data of 10.5V. 
 ![image](https://github.com/BruceLiang123/MThings_Pack/assets/49439470/569a458c-e7e1-475e-8ed8-ae2ebf436fdf)
+
 When inputting data configuration, MThings provides parameters including four items: transmission type, UI type, coefficient, and unit. Their introductions are: 
 ![image](https://github.com/BruceLiang123/MThings_Pack/assets/49439470/9f9ab36d-dcfe-4147-aecd-71bf32a061c4)
+
 MThings supports conversion of multiple transmission and UI types, with the corresponding relationship as follows:
 ![image](https://github.com/BruceLiang123/MThings_Pack/assets/49439470/95089fae-a89d-47e0-bcaf-19174d0aa346)
+
 
 ## Word order/Byte order
 **Byte order** is a common concept in communication debugging, such as local byte order and network byte order. The concept of **word order** also exists in the MODBUS protocol. 
@@ -42,8 +47,10 @@ d)	The other quantity of registers, word order and byte order are Big Endian by 
 # Usage Flow
 ![image](https://github.com/BruceLiang123/MThings_Pack/assets/49439470/3e13f873-1b00-496e-8f0a-acd3d91b6d97)
 
+
 # UI Partition
 ![image](https://github.com/BruceLiang123/MThings_Pack/assets/49439470/b6596457-b466-44a0-bdd8-ba8961c2e1e4)
+
 1.	Main Menu: used to switch to Function Page. 
 2.	Device List: assist for "Main Menu", where users can switch to the current active device by clicking on the device name and specify the device to which the new "Function Page" belongs. 
 3.	Auxiliary Menu: serves as the entry point for configuration file operation, channel management, system parameters, user management, license management, and other functions.
